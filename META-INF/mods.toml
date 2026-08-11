@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="random"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Random Palladium Addon"
+description='''
+An Paladium Addon. There are many Random Powers in it
+'''
+
+[[dependencies.random]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.4.1,)"
+ordering = "NONE"
+side = "BOTH"

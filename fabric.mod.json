@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "LordFi"
+    ],
+    "environment": "*",
+    "id": "random",
+    "version": "1.0.0",
+    "name": "Random Palladium Addon",
+    "description": "An Paladium Addon. There are many Random Powers in it",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

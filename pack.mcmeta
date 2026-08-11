@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "random",
+        "pack_format": 15,
+        "description": "An Paladium Addon. There are many Random Powers in it",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
